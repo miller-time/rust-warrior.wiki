@@ -2,4 +2,4 @@ I've looked at the source for [Ruby Warrior](https://github.com/ryanb/ruby-warri
 
 ### [The Starter](https://github.com/miller-time/rust-warrior/wiki/Starter)
 
-### The Game Engine
+### [The Game Engine](https://github.com/miller-time/rust-warrior/wiki/Game-Engine)
