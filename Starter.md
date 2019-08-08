@@ -29,7 +29,7 @@ Note: `Floor` has `units`, and it creates instances of `Space` on the fly, passi
 
 Okay, we loaded the level. Next up, to generate the player!
 
-`player_loader.rb`: https://github.com/ryanb/ruby-warrior/blob/master/lib/ruby_warrior/player_generator.rb
+`player_generator.rb`: https://github.com/ryanb/ruby-warrior/blob/master/lib/ruby_warrior/player_generator.rb
 
 Some templates are used to create the `player.rb` and `README` files:
 
