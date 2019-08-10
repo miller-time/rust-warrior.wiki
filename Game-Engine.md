@@ -4,7 +4,7 @@ The game is played the same way that the initial files are generated: by running
 
 ### Rust Warrior
 
-Unlike Ruby Warrior, there is not a **binary** that is provided that runs the game. Instead, the provided `rust-warrior` binary only generates the project. The game engine is imported as a **library**. The starter player code:
+Unlike Ruby Warrior, there is not a **binary** that is provided that runs the game. Instead, the provided `rust-warrior` binary only generates the project. The game engine is imported as a **library** in the generated project. The starter player code:
 
 ```rust
 use rust_warrior::{{Game, Player, Warrior}};
