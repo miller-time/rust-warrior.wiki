@@ -2,6 +2,10 @@
 
 The game is played the same way that the initial files are generated: by running the `rubywarrior` command.
 
+[`game.rb`](https://github.com/ryanb/ruby-warrior/blob/master/lib/ruby_warrior/game.rb)
+
+We start in `start`, of course. 
+
 ### Rust Warrior
 
 Unlike Ruby Warrior, there is not a **binary** that is provided that runs the game. Instead, the provided `rust-warrior` binary only generates the project. The game engine is imported as a **library** in the generated project. The starter player code:
